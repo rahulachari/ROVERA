@@ -1,0 +1,91 @@
+/* Design tokens from DESIGN.md + BBF live scale */
+:root {
+  /* Colors — strictly restrained palette from DESIGN.md */
+  --color-1: #000000;
+  --color-2: #FFFFFF;
+
+  /* Semantic aliases derived strictly from color-1 and color-2 */
+  --color-text-primary: var(--color-1);
+  --color-text-light: var(--color-2);
+  --color-text-secondary: rgba(0, 0, 0, 0.62);
+  --color-text-muted: rgba(0, 0, 0, 0.44);
+  --color-text-light-muted: rgba(255, 255, 255, 0.78);
+  --color-surface: var(--color-2);
+  --color-surface-inverse: var(--color-1);
+  --color-surface-gray: rgba(0, 0, 0, 0.05);
+  --color-border: rgba(0, 0, 0, 0.11);
+  --color-border-strong: rgba(0, 0, 0, 0.28);
+  --color-border-inverse: rgba(255, 255, 255, 0.34);
+  --color-overlay-soft: rgba(0, 0, 0, 0.22);
+  --color-overlay-mid: rgba(0, 0, 0, 0.44);
+  --color-overlay-strong: rgba(0, 0, 0, 0.64);
+  --color-overlay-modal: rgba(0, 0, 0, 0.86);
+  --color-focus-ring: var(--color-1);
+  --color-focus-ring-inverse: var(--color-2);
+
+  /* Typography — single geometric sans typeface, weights 300 & 400 */
+  --font-sans: 'Sofia Pro', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+
+  /* BBF fluid typography levels */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 16px;
+  --text-lg: 24px;
+  --bbf-title-1: clamp(30px, 4.2vw, 62px);
+  --bbf-title-2: clamp(24px, 3.2vw, 46px);
+  --bbf-title-3: clamp(20px, 2.25vw, 32px);
+  --bbf-body-1: clamp(16px, 1.65vw, 24px);
+  --bbf-body-2: clamp(14px, 1.15vw, 18px);
+
+  /* Exact line heights from DESIGN.md */
+  --leading-tight: 1.12;
+  --leading-snug: 19.1988px;
+  --leading-normal: 23.9985px;
+  --leading-relaxed: 30.4781px;
+
+  /* Exact spacing scale from DESIGN.md (base unit: 4px) */
+  --space-1: 2px;
+  --space-2: 3px;
+  --space-3: 4px;
+  --space-4: 6px;
+  --space-5: 19px;
+  --space-6: 38px;
+  --space-7: 40px;
+  --space-8: 43px;
+  --space-9: 50px;
+  --space-10: 52px;
+  --space-11: 59px;
+  --space-12: 64px;
+  --space-13: 84px;
+  --space-14: 99px;
+  --space-15: 131px;
+  --space-16: 162px;
+  --space-17: 166px;
+  --space-18: 205px;
+  --space-19: 226px;
+
+  /* Shapes — pinned to DESIGN.md detected set */
+  --radius-sm: 0.199987px;
+  --radius-md: 2.68435e+07px;
+  --radius-full: 50%;
+
+  /* Motion — exact cubic-bezier from DESIGN.md + smooth reveal curve */
+  --ease-base: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-base: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    translate 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    scale 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    rotate 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-reveal: transform 0.85s var(--ease-editorial), opacity 0.85s var(--ease-editorial);
+  --motion-color: background-color 0.25s var(--ease-base),
+    color 0.25s var(--ease-base),
+    border-color 0.25s var(--ease-base),
+    opacity 0.25s var(--ease-base);
+
+  /* Layout */
+  --container-max: 1680px;
+  --header-height: 92px;
+  --header-height-scrolled: 74px;
+}
